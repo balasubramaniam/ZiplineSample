@@ -215,7 +215,7 @@ fun RenderUiNode(node: UiNode, depth: Int = 0) {
                 elevation = 2.dp,
                 modifier = Modifier.padding(4.dp).fillMaxWidth().height(150.dp)
             ) {
-                Box(modifier = Modifier.fillMaxSize().padding(8.dp)) {
+                Box(modifier = Modifier.fillMaxSize().padding(16.dp)) {
                     Text("[Image: ${node.url}]")
                 }
             }
